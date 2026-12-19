@@ -199,10 +199,4 @@ CUSTOM_MODEL="custom_model"
    - Includes all sources and references
    - Organizes information in a clear, readable format
   
-## Community implementations
 
-**Python**: https://github.com/Finance-LLMs/deep-research-python
-
-## License
-
-MIT License - feel free to use and modify as needed.
